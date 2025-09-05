@@ -1,0 +1,3 @@
+Inheritance2.inheritance2
+Inheritance2.Child
+Inheritance2.Parent

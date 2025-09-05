@@ -1,0 +1,3 @@
+inheritance.Animal
+inheritance.Inheritance1
+inheritance.Cat

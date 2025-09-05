@@ -1,0 +1,3 @@
+inheritance.inheritance8
+inheritance.Shape
+inheritance.Circle

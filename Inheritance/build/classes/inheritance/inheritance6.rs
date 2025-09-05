@@ -1,0 +1,3 @@
+inheritance.Animal
+inheritance.inheritance6
+inheritance.Cheetah

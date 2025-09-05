@@ -1,0 +1,5 @@
+inheritance.Vehicle
+inheritance.inheritance9
+inheritance.Truck
+inheritance.Motorcycle
+inheritance.Car
